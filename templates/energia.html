@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Energia</title>
+
+<!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;600;700;800&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <nav>
+            <h2>EcoMath</h2>
+
+            <ul>
+                <li><a href="/">Início</a></li>
+                <li><a href="/sobre">Sobre</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <h1>Calculadora de Energia</h1>
+
+        <form action="/resultado-energia" method="POST">
+
+            <label>Quantos aparelhos elétricos você possui?</label>
+            <input type="number" name="aparelhos">
+
+            <label>Quantas horas por dia você utiliza esses aparelhos?</label>
+            <input type="number" name="horas">
+
+            <label>Qual é a potência média dos seus aparelhos (em watts)?</label>
+            <input type="number" name="potencia">
+
+            <button type="submit">
+
+                Calcular
+
+            </button>
+
+        </form>
+
+    <footer>
+        <p>© 2026 Calculadora Ecológica - Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

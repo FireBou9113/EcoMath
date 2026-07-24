@@ -1,0 +1,163 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background:#bfdfc7;
+    text-align:center;
+}
+
+header{
+    background:rgb(64, 97, 69);
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+}
+
+nav h2{
+    color:#bfdfc7;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+    margin:0;
+    padding:0;
+}
+
+nav a{
+    text-decoration:none;
+    color:#ffffff;
+    font-weight:600;
+}
+
+nav a:hover{
+    color:#2E8B57;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 1px;
+}
+
+h1{
+    color:#2E8B57;
+    margin-top: 50px;
+    font-size: 48px;
+    font-family: 'League Spartan', sans-serif;
+    font-weight: 700;
+}
+
+
+main p{
+    color: #2E8B57;
+    font-size: 18px;
+    font-weight: 600;
+    margin: 1px 0;
+    
+}
+
+footer{
+    background:#222;
+    color:white;
+    position:fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    margin-top:60px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:280px;
+    height:250px;
+    background:white;
+    border-radius:20px;
+    text-decoration:none;
+    color:#2E8B57;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 30px rgba(0,0,0,.25);
+    background:#2E8B57;
+    color:white;
+    cursor:pointer;
+}
+
+.card h2{
+    margin-bottom:15px;
+    font-size:32px;
+}
+
+.card p{
+    width:80%;
+    text-align:center;
+    font-size:17px;
+}
+
+.sobre1{
+    margin-top: 50px;
+    font-size: 48px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.sobre2 p{
+    font-size: 25px;
+}
+
+.sobre2 p:first-child{
+    margin-top: 50px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+    width:500px;
+    margin:auto;
+    margin-top:40px;
+}
+
+input, select{
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    font-size:18px;
+}
+
+button{
+    background:#2E8B57;
+    color:white;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    font-size:20px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#256d45;
+}
